@@ -8,10 +8,18 @@ body {
     height: 100vh;
     width: 100%;
     background-color: #232627;
+    color: #ffffff;
 }
 
+/* Termianl */
 #terminal {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
+
+#terminal-title {
+    display: flex;
+    justify-content: center;
+    font-size: 1em;
 }
